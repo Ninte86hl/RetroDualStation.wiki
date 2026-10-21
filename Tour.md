@@ -2,12 +2,26 @@
 
 *[Deutsche Fassung](Tour-DE)*
 
-RetroDualStation turns ROCKNIX on the Anbernic RG DS Plus into **one system with two screens**.
+RetroDualStation turns ROCKNIX on the Anbernic RG DS Plus and RG DS into **one system with two screens**.
 This tour shows the additions on top of EmulationStation: the two special buttons, the
 Control Center, the Game switcher, the Power menu and the Artwork Manager.
 
 The same tour runs once on the device after installation. You can start it again at any time
 from the Control Center with **Select**.
+
+---
+
+## 0. Your entries in Ports
+
+After installing, you'll find RDS in **Ports** by these icons:
+
+| | Entry | What for |
+|:-:|---|---|
+| <img src="https://raw.githubusercontent.com/Ninte86hl/RetroDualStation/main/docs/icons/rds-install.png" width="48"> | **Install RDS** | Installs or updates RDS |
+| <img src="https://raw.githubusercontent.com/Ninte86hl/RetroDualStation/main/docs/icons/rds-dual.png" width="48"> | **RDS Dual-Screen** | ES across both screens |
+| <img src="https://raw.githubusercontent.com/Ninte86hl/RetroDualStation/main/docs/icons/rds-single.png" width="48"> | **RDS Single-Screen** | Stock ES on one screen, e.g. for scraping |
+| <img src="https://raw.githubusercontent.com/Ninte86hl/RetroDualStation/main/docs/icons/rds-artwork.png" width="48"> | **Artwork Manager** | Boxart, icons and hero images on the device |
+| <img src="https://raw.githubusercontent.com/Ninte86hl/RetroDualStation/main/docs/icons/rds-uninstall.png" width="48"> | **Uninstall RDS** | Back to stock; games and saves stay |
 
 ---
 
