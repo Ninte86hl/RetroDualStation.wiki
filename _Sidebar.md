@@ -10,7 +10,7 @@
 - [DraStic games](DraStic-Games)
 - [RDS files](Files)
 - [Roadmap](Roadmap)
-- [About the developer](About-the-Developer) |
+- [About the developer](About-the-Developer)
 
 **🇩🇪 Deutsch**
 - [Start](Home-DE)
