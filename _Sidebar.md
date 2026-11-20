@@ -24,6 +24,6 @@
 - [DraStic-Spiele](DraStic-Spiele)
 - [Dateien von RDS](Dateien)
 - [Roadmap](Roadmap-DE)
-- [About the developer](About-the-Developer)
+- [Über den Entwickler](Ueber-den-Entwickler)
 
 [GitHub-Repo](https://github.com/Ninte86hl/RetroDualStation) · [Releases](https://github.com/Ninte86hl/RetroDualStation/releases/latest)
