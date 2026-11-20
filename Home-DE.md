@@ -14,6 +14,7 @@
 | [Artwork Manager](Artwork-Manager-DE) | Boxart, Icon und Hero direkt am Gerät |
 | [Gut zu wissen](Gut-zu-wissen) | Tipps, Einschränkungen, Fehlerbehebung |
 | [Roadmap](Roadmap-DE) | Was fertig ist und was kommt |
+| [Über den Entwickler](Ueber-den-Entwickler) | Warum es RDS gibt und wie Ideen, Tests und KI zusammenspielen |
 
 Android-Handheld von Retroid oder AYN? Schau beim kleinen Bruder **[Hugminn](https://github.com/Ninte86hl/Hugminn)** vorbei.
 
