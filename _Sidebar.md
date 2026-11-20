@@ -24,6 +24,6 @@
 - [DraStic-Spiele](DraStic-Spiele)
 - [Dateien von RDS](Dateien)
 - [Roadmap](Roadmap-DE)
-| [Über den Entwickler](Ueber-den-Entwickler) | Warum es RDS gibt und wie Ideen, Tests und KI zusammenspielen |
+- [About the developer](About-the-Developer)
 
 [GitHub-Repo](https://github.com/Ninte86hl/RetroDualStation) · [Releases](https://github.com/Ninte86hl/RetroDualStation/releases/latest)
