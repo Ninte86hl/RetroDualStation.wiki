@@ -10,7 +10,7 @@
 - [DraStic games](DraStic-Games)
 - [RDS files](Files)
 - [Roadmap](Roadmap)
-| [About the developer](About-the-Developer) | Why RDS exists, and how ideas, tests and AI work together |
+- [About the developer](About-the-Developer) |
 
 **🇩🇪 Deutsch**
 - [Start](Home-DE)
